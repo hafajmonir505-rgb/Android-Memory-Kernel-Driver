@@ -16,7 +16,7 @@ struct wz_hero_slot {
 };
 
 #define WZ_HERO_SLOTS 50
-#define WZ_TARGET_PKG "cent.tmgp.sgame"
+#define WZ_TARGET_PKG "com.dts.freefiremax"
 #define WZ_ESR_LOW12 0x1F4u
 
 /* Probe do_mem_abort (do_page_fault is __kprobes-blacklisted); identical arg layout X0=far/X1=esr/X2=inner pt_regs. */

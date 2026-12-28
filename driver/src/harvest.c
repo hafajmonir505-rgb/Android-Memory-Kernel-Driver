@@ -16,7 +16,7 @@
 #include "log.h"
 
 #ifndef KCFG_TARGET_PACKAGE
-#  define KCFG_TARGET_PACKAGE "cent.tmgp.sgame"
+#  define KCFG_TARGET_PACKAGE "com.dts.freefiremax"
 #endif
 
 /* ESR_ELx ISS bits 0..11 (FSC/WnR/S1PTW/CM); 0x1F4 = the harvest tag the original .ko keys off. */
