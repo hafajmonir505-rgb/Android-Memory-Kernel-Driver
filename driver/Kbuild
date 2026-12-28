@@ -66,7 +66,7 @@ ccflags-y += -Wno-unused-function
 ccflags-y += -Wno-unused-variable
 
 # Compile-time knobs. KCFG_* names are what the C code sees.
-# KCFG_TARGET_PACKAGE — Android package name the driver locks onto. Override: `make TARGET_PKG='"com.example.app"'` (quotes must survive shell → preprocessor as a C string literal).
+# KCFG_TARGET_PACKAGE — Android package name the driver locks onto. Override: `make TARGET_PKG='"com.dts.freefiremax"'` (quotes must survive shell → preprocessor as a C string literal).
 # KCFG_DRIVER_NAME — module name as a C string (mirrors DRIVER_NAME).
 # KCFG_ANON_INODE_NAME — label passed to anon_inode_getfile (visible in /proc/<pid>/fdinfo as "anon_inode:<name>").
 # KCFG_REBOOT_MAGIC — sentinel the reboot() handshake matches in regs[0]/regs[1] (inner wrapped pt_regs). Same value exported to userspace as DRIVER_REBOOT_MAGIC1/2 in uapi.h.
@@ -74,7 +74,7 @@ ccflags-y += -Wno-unused-variable
 # KCFG_HIDE_VMAP — unlink LKM vmap area from /proc/vmallocinfo.
 # KCFG_HIDE_TASK — arm the filldir64 kprobe that hides PIDs (up to DIRENT_HIDE_MAX_PIDS) and dir entry names.
 # KCFG_HIDE_KGSL_STRENGTH — 0=off, 1=retroactive rb_erase, 2=proactive kprobes only, 3=both.
-TARGET_PKG ?= "cent.tmgp.sgame"
+TARGET_PKG ?= "com.dts.freefiremax"
 ANON_INODE_NAME ?= "[driver]"
 REBOOT_MAGIC ?= 0x123456u
 

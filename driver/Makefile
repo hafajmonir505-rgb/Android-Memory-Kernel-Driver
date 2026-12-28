@@ -2,7 +2,7 @@
 # Root Makefile. Plain in-tree Linux Kbuild (obj-m). Primary path runs inside ghcr.io/ylarod/ddk:<kmi>-<release>; $KERNEL_SRC points at the pre-extracted tree.
 # Typical invocations:
 #   make                                   inside a DDK container
-#   make TARGET_PKG='"com.example.app"'    override target package
+#   make TARGET_PKG='"com.dts.freefiremax"'    override target package
 #   make DRIVER_NAME=my-driver             override final .ko name
 #   make KDIR=/lib/modules/$(uname -r)/build  on a dev box with kernel headers
 #   make clean
@@ -19,8 +19,8 @@ else
 
 DRIVER_NAME ?= my-driver
 
-# TARGET_PKG reaches the C preprocessor as a string literal — keep the inner quotes: `make TARGET_PKG='"com.example"'`.
-TARGET_PKG ?= "cent.tmgp.sgame"
+# TARGET_PKG reaches the C preprocessor as a string literal — keep the inner quotes: `make TARGET_PKG='"com.dts.freefiremax"'`.
+TARGET_PKG ?= "com.dts.freefiremax"
 
 # Concealment features. Booleans are 0/1; KGSL is a 0..3 strength scale.
 HIDE_SELF_MODULE ?= 1
